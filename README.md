@@ -1,6 +1,6 @@
-Skeletal Muscle Radiomics Worklow
+Skeletal Muscle MRI Radiomics Worklow
 
-This repository contains the core scripts used to run the radiomics workflow for distinguishing between children diagnosed with cerebral palsy and typically developing children. This includes feature extraction using PyRadiomics, a feature selection and ranking pipeline, a statistical analysis using a Mann-Whitney U test, and classification using RadiomiX. Additional scripts demonstrating how MuscleMap segmentation can be performed and adjustments used in the RadiomiX framework are also included. The goal is to allow easy reproducibility and future radiomic analysis using a similar workflow. 
+This repository contains the core scripts used to run the skeletal muscle MRI radiomics workflow used in this study. This includes feature extraction using PyRadiomics, a feature selection and ranking pipeline, a statistical analysis using a Mann-Whitney U test, and classification using RadiomiX. Additional scripts demonstrating how MuscleMap segmentation can be performed and adjustments used in the RadiomiX framework are also included. The goal is to allow for easy reproducibility and future radiomic analysis using a similar workflow. 
 
 No medical data is or should be included in this repository. The provided code can be implemented on medical data of different types but may have to be altered depending on data format.
 
